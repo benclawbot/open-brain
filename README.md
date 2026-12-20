@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/project-house-hero.webp" alt="Open Brain — persistent memory, continuous learning, and context-aware intelligence for coding agents" width="100%">
+  <img src="assets/project-house-ai-cover.webp" alt="Open Brain — persistent memory, continuous learning, and context-aware intelligence for coding agents" width="100%">
 </p>
 
 # Open Brain
