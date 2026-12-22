@@ -14,7 +14,7 @@ mcp[cli]>=1.1.0
 fastmcp>=0.2.0
 
 # NLP/Entity extraction
-spacy>=3.7.4
+spacy>=3.8.21
 nltk>=3.8.1
 
 # Analytics
